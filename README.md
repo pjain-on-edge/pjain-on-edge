@@ -1,16 +1,24 @@
-## Hi there 👋
+# Pranay Jain
 
-<!--
-**pjain-on-edge/pjain-on-edge** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Embedded engineer. I write firmware, build test infrastructure,
+and research how AI runs on constrained hardware.
 
-Here are some ideas to get you started:
+3+ years across production IoT, research, and 
+everything in between, from FreeRTOS task schedulers to 
+TinyML benchmarking on ARM Cortex-M.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Published · Patented · Based in Germany 🇩🇪
+
+---
+
+**Stack**
+`C` `C++` `Python` `FreeRTOS` `Embedded Linux` 
+`ESP32` `STM32` `ARM Cortex-M` `ROS2` `TinyML`
+
+**Currently building**
+→ [ARGUS](./argus-robot) — Autonomous Inspection Robot  
+   STM32 + FreeRTOS · RPi4 + ROS2 · Edge AI on Coral
+
+---
+
+📎 [LinkedIn](https://www.linkedin.com/in/pranay-jain26/)
